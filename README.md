@@ -125,7 +125,7 @@ If you have [Claude Code](https://docs.claude.com/en/docs/claude-code) installed
 
 ```bash
 # Clone or download this repo
-git clone https://github.com/<YOUR_USERNAME>/suno-song-prompt-generator.git
+git clone https://github.com/<sarvarbekabdupattoyev>/suno-song-prompt-generator.git
 
 # Move it into your Claude skills directory
 mkdir -p ~/.claude/skills
