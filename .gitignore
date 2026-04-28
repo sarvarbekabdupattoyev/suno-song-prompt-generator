@@ -1,0 +1,67 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+*.sublime-workspace
+*.sublime-project
+
+# Backup files
+*.bak
+*.tmp
+*.temp
+*.orig
+
+# Local notes & drafts (don't commit personal scratch work)
+NOTES.md
+TODO.local.md
+drafts/
+.scratch/
+
+# Build artifacts (if anyone packages this skill)
+*.skill
+build/
+dist/
+*.zip
+*.tar.gz
+
+# Python (if scripts get added later)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+
+# Node (if scripts get added later)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+*.log
+logs/
+
+# Local environment overrides
+.env.local
+.env.*.local
+config.local.*
